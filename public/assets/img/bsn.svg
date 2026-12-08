@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 120" role="img" aria-label="BSN - Bureau de Sécurité Nationale">
+  <g fill="none" stroke="#646e79" stroke-width="2.2">
+    <circle cx="88" cy="12" r="6"/><circle cx="132" cy="12" r="6"/>
+    <circle cx="82" cy="44" r="6"/><circle cx="138" cy="44" r="6"/>
+    <path d="M93 16l7 8M127 16l-7 8M87 40l8-6M133 40l-8-6"/>
+    <path d="M90 28q20-16 40 0q-20 16-40 0z"/>
+  </g>
+  <circle cx="110" cy="28" r="5" fill="#4FA0FF"/>
+  <text x="110" y="92" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="300"
+        letter-spacing="10" fill="none" stroke="#646e79" stroke-width="1.6">BSN</text>
+  <text x="110" y="106" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5"
+        letter-spacing="1.2" fill="#646e79">Bureau de Sécurité Nationale</text>
+  <rect x="40" y="112" width="140" height="3" rx="1.5" fill="#4FA0FF"/>
+</svg>

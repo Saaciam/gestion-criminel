@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 200" role="img" aria-label="Agent">
+  <rect width="160" height="200" fill="#d6e6fb"/>
+  <path d="M44 62q36-26 72 0l-6 14H50z" fill="#1b2a3c"/>
+  <rect x="50" y="70" width="60" height="7" fill="#4FA0FF"/>
+  <circle cx="80" cy="96" r="28" fill="#7f9bbd"/>
+  <path d="M18 200c4-48 30-68 62-68s58 20 62 68z" fill="#1b2a3c"/>
+  <path d="M80 140l-8 14 8 30 8-30z" fill="#4FA0FF"/>
+</svg>
